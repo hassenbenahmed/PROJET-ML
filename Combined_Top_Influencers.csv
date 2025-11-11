@@ -1,0 +1,9 @@
+Rank,Channel Info,Influence Score,Followers,Avg. Likes,Posts,60-Day Eng Rate,New Post Avg. Likes,Total Likes,Country Or Region,Category,Rank_in_1000
+1,Influencer One,100,1000000,25000,150,2.5,20000,100000,USA,Food,1
+2,Influencer Two,98,950000,24000,180,2.3,21000,90000,UK,Fashion,2
+3,Influencer Three,95,900000,30000,200,3.0,22000,85000,Canada,Travel,3
+...
+200,Influencer Two Hundred,1,50000,1000,10,1.0,800,5000,Australia,Lifestyle,200
+201,New Influencer One,,800000,,,,,,Canada,Music,
+202,New Influencer Two,,750000,,,,,,USA,Tech,
+...
